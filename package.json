@@ -1,0 +1,51 @@
+{
+  "name": "launchpad-cli",
+  "version": "1.0.0",
+  "description": "CLI tool for scaffolding rapid development monorepo projects with TypeScript, React, and modern tools",
+  "main": "dist/index.js",
+  "bin": {
+    "launchpad": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "npm run build && node dist/index.js test-project",
+    "link": "npm run build && npm link"
+  },
+  "keywords": [
+    "cli",
+    "scaffold",
+    "monorepo",
+    "typescript",
+    "react",
+    "react-native",
+    "fastify",
+    "rapid-development",
+    "launchpad",
+    "project-generator"
+  ],
+  "author": "David Wolfenden",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "inquirer": "^9.2.12",
+    "chalk": "^5.3.0",
+    "ora": "^7.0.1",
+    "fs-extra": "^11.1.1",
+    "execa": "^8.0.1",
+    "mustache": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "@types/inquirer": "^9.0.3",
+    "@types/fs-extra": "^11.0.2",
+    "@types/mustache": "^4.2.2",
+    "tsx": "^3.14.0",
+    "typescript": "^5.2.2"
+  },
+  "files": [
+    "dist/**/*",
+    "templates/**/*"
+  ]
+}
